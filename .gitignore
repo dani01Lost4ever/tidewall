@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.local
+.DS_Store
+.vite/
+*.log
+
+# Backend SQLite database (local data; never commit user accounts/progress)
+server/data.db
+server/data.db-*
