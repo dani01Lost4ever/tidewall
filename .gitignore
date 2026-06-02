@@ -5,7 +5,7 @@ coverage/
 .DS_Store
 .vite/
 *.log
-
+.idea
 # Backend SQLite database (local data; never commit user accounts/progress)
 server/data.db
 server/data.db-*
